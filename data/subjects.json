@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Mathematics",
+    "code": "MATH101",
+    "teacher": "Dr. Anderson",
+    "schedule": "Mon, Wed, Fri - 9:00 AM"
+  },
+  {
+    "id": 2,
+    "name": "Physics",
+    "code": "PHY101",
+    "teacher": "Prof. Johnson",
+    "schedule": "Tue, Thu - 10:00 AM"
+  },
+  {
+    "id": 3,
+    "name": "Computer Science",
+    "code": "CS101",
+    "teacher": "Dr. Smith",
+    "schedule": "Mon, Wed, Fri - 2:00 PM"
+  },
+  {
+    "id": 4,
+    "name": "Chemistry",
+    "code": "CHEM101",
+    "teacher": "Prof. Davis",
+    "schedule": "Tue, Thu - 11:00 AM"
+  }
+]

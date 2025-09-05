@@ -1,0 +1,31 @@
+[
+  { "id": 1, "studentId": 101, "subject": "Mathematics", "date": "2025-01-05", "status": "Present" },
+  { "id": 2, "studentId": 101, "subject": "Physics", "date": "2025-01-04", "status": "Absent" },
+  { "id": 3, "studentId": 101, "subject": "Computer Science", "date": "2025-01-03", "status": "Present" },
+  { "id": 4, "studentId": 101, "subject": "Mathematics", "date": "2025-01-02", "status": "Present" },
+  { "id": 5, "studentId": 101, "subject": "Chemistry", "date": "2025-01-01", "status": "Absent" },
+
+  { "id": 6, "studentId": 102, "subject": "Mathematics", "date": "2025-01-05", "status": "Present" },
+  { "id": 7, "studentId": 102, "subject": "Physics", "date": "2025-01-04", "status": "Present" },
+  { "id": 8, "studentId": 102, "subject": "Computer Science", "date": "2025-01-03", "status": "Absent" },
+  { "id": 9, "studentId": 102, "subject": "Mathematics", "date": "2025-01-02", "status": "Present" },
+  { "id": 10, "studentId": 102, "subject": "Chemistry", "date": "2025-01-01", "status": "Present" },
+
+  { "id": 11, "studentId": 103, "subject": "Mathematics", "date": "2025-01-05", "status": "Absent" },
+  { "id": 12, "studentId": 103, "subject": "Physics", "date": "2025-01-04", "status": "Absent" },
+  { "id": 13, "studentId": 103, "subject": "Computer Science", "date": "2025-01-03", "status": "Absent" },
+  { "id": 14, "studentId": 103, "subject": "Mathematics", "date": "2025-01-02", "status": "Present" },
+  { "id": 15, "studentId": 103, "subject": "Chemistry", "date": "2025-01-01", "status": "Absent" },
+
+  { "id": 16, "studentId": 104, "subject": "Mathematics", "date": "2025-01-05", "status": "Present" },
+  { "id": 17, "studentId": 104, "subject": "Physics", "date": "2025-01-04", "status": "Present" },
+  { "id": 18, "studentId": 104, "subject": "Computer Science", "date": "2025-01-03", "status": "Present" },
+  { "id": 19, "studentId": 104, "subject": "Mathematics", "date": "2025-01-02", "status": "Present" },
+  { "id": 20, "studentId": 104, "subject": "Chemistry", "date": "2025-01-01", "status": "Present" },
+
+  { "id": 21, "studentId": 105, "subject": "Mathematics", "date": "2025-01-05", "status": "Present" },
+  { "id": 22, "studentId": 105, "subject": "Physics", "date": "2025-01-04", "status": "Absent" },
+  { "id": 23, "studentId": 105, "subject": "Computer Science", "date": "2025-01-03", "status": "Present" },
+  { "id": 24, "studentId": 105, "subject": "Mathematics", "date": "2025-01-02", "status": "Absent" },
+  { "id": 25, "studentId": 105, "subject": "Chemistry", "date": "2025-01-01", "status": "Present" }
+]

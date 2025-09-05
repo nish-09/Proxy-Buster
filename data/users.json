@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "username": "student101",
+    "password": "password123",
+    "role": "student",
+    "studentId": 101,
+    "name": "John Doe"
+  },
+  {
+    "id": 2,
+    "username": "student102",
+    "password": "password123",
+    "role": "student",
+    "studentId": 102,
+    "name": "Jane Smith"
+  },
+  {
+    "id": 5,
+    "username": "student103",
+    "password": "password123",
+    "role": "student",
+    "studentId": 103,
+    "name": "Mike Johnson"
+  },
+  {
+    "id": 6,
+    "username": "student104",
+    "password": "password123",
+    "role": "student",
+    "studentId": 104,
+    "name": "Sarah Wilson"
+  },
+  {
+    "id": 7,
+    "username": "student105",
+    "password": "password123",
+    "role": "student",
+    "studentId": 105,
+    "name": "David Brown"
+  },
+  {
+    "id": 3,
+    "username": "teacher1",
+    "password": "teacher123",
+    "role": "teacher",
+    "teacherId": 1,
+    "name": "Dr. Anderson"
+  },
+  {
+    "id": 4,
+    "username": "teacher2",
+    "password": "teacher123",
+    "role": "teacher",
+    "teacherId": 2,
+    "name": "Prof. Johnson"
+  }
+]

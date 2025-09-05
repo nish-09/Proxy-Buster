@@ -1,0 +1,26 @@
+[
+  {
+    "teacherId": 1,
+    "teacherName": "Dr. Anderson",
+    "assignments": [
+      {
+        "subjectId": 1,
+        "subjectName": "Mathematics",
+        "subjectCode": "MATH101",
+        "classes": ["CS-A", "CS-B"]
+      }
+    ]
+  },
+  {
+    "teacherId": 2,
+    "teacherName": "Prof. Johnson",
+    "assignments": [
+      {
+        "subjectId": 2,
+        "subjectName": "Physics",
+        "subjectCode": "PHY101",
+        "classes": ["CS-A"]
+      }
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": 101,
+    "name": "John Doe",
+    "email": "john.doe@student.edu",
+    "class": "CS-A",
+    "rollNumber": "CS101"
+  },
+  {
+    "id": 102,
+    "name": "Jane Smith",
+    "email": "jane.smith@student.edu",
+    "class": "CS-A",
+    "rollNumber": "CS102"
+  },
+  {
+    "id": 103,
+    "name": "Mike Johnson",
+    "email": "mike.johnson@student.edu",
+    "class": "CS-B",
+    "rollNumber": "CS103"
+  },
+  {
+    "id": 104,
+    "name": "Sarah Wilson",
+    "email": "sarah.wilson@student.edu",
+    "class": "CS-B",
+    "rollNumber": "CS104"
+  },
+  {
+    "id": 105,
+    "name": "David Brown",
+    "email": "david.brown@student.edu",
+    "class": "CS-A",
+    "rollNumber": "CS105"
+  }
+]
